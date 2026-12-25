@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Collection | VELORA</title>
+  <meta name="description" content="Browse all six VELORA fragrances, explore scent families, search by name, and sort by price.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="topline">The VELORA collection · Six expressions of scent</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Velora home">VELORA<small>FINE FRAGRANCE</small></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Collection</a><a href="product.html">Signature Scent</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="cart.html" class="bag-link">Bag <span class="bag-count">0</span></a></nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="container page-heading"><p class="eyebrow">Eau de parfum</p><h1>The collection.</h1><p class="muted">Find the fragrance that speaks to you. Search by name or discover a new scent family.</p></section>
+    <section class="container section" style="padding-top: 0">
+      <div class="filters">
+        <div class="field"><label for="search">Search fragrances</label><input type="search" id="search" placeholder="Try rose or amber"></div>
+        <div class="field"><label for="family">Scent family</label><select id="family"><option value="all">All families</option><option value="Oriental">Oriental</option><option value="Floral">Floral</option><option value="Gourmand">Gourmand</option><option value="Woody">Woody</option><option value="Fresh">Fresh</option></select></div>
+        <div class="field"><label for="sort">Sort by</label><select id="sort"><option value="default">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <p id="results-count" class="results-count" aria-live="polite">6 fragrances found</p>
+      <p id="no-results" hidden>No fragrances match your search. Try another name or scent family.</p>
+      <div id="products" class="product-grid"><article class="product-card" data-family="Oriental" data-price="1850">
+  <a href="product.html?id=noir" class="product-photo"><img src="images/noir.webp" alt="Dark amber perfume bottle with amber resin on volcanic stone" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Oriental · 50 ml</p>
+    <h3><a href="product.html?id=noir">Amber Noir</a></h3>
+    <div class="price-row"><p>Amber resin · Sandalwood</p><span class="price">EGP 1,850</span></div>
+    <div class="card-actions"><a href="product.html?id=noir" class="button outline">Discover</a><button class="button" data-add="noir">Add to bag</button></div>
+  </div>
+</article><article class="product-card" data-family="Floral" data-price="1650">
+  <a href="product.html?id=rose" class="product-photo"><img src="images/rose.webp" alt="Soft pink perfume bottle surrounded by rose petals" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Floral · 50 ml</p>
+    <h3><a href="product.html?id=rose">Rose Éclat</a></h3>
+    <div class="price-row"><p>Damask rose · White musk</p><span class="price">EGP 1,650</span></div>
+    <div class="card-actions"><a href="product.html?id=rose" class="button outline">Discover</a><button class="button" data-add="rose">Add to bag</button></div>
+  </div>
+</article><article class="product-card" data-family="Gourmand" data-price="1750">
+  <a href="product.html?id=gold" class="product-photo"><img src="images/gold.webp" alt="Golden perfume bottle with vanilla pods and flower" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Gourmand · 50 ml</p>
+    <h3><a href="product.html?id=gold">Vanille Dorée</a></h3>
+    <div class="price-row"><p>Vanilla · Tonka bean</p><span class="price">EGP 1,750</span></div>
+    <div class="card-actions"><a href="product.html?id=gold" class="button outline">Discover</a><button class="button" data-add="gold">Add to bag</button></div>
+  </div>
+</article><article class="product-card" data-family="Woody" data-price="1900">
+  <a href="product.html?id=cedar" class="product-photo"><img src="images/cedar.webp" alt="Dark green perfume bottle with cedar wood" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Woody · 50 ml</p>
+    <h3><a href="product.html?id=cedar">Cèdre Vert</a></h3>
+    <div class="price-row"><p>Cedarwood · Vetiver</p><span class="price">EGP 1,900</span></div>
+    <div class="card-actions"><a href="product.html?id=cedar" class="button outline">Discover</a><button class="button" data-add="cedar">Add to bag</button></div>
+  </div>
+</article><article class="product-card" data-family="Fresh" data-price="1500">
+  <a href="product.html?id=azure" class="product-photo"><img src="images/azure.webp" alt="Pale blue fragrance bottle with bergamot" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Fresh · 50 ml</p>
+    <h3><a href="product.html?id=azure">Bergamote Bleue</a></h3>
+    <div class="price-row"><p>Bergamot · Clean musk</p><span class="price">EGP 1,500</span></div>
+    <div class="card-actions"><a href="product.html?id=azure" class="button outline">Discover</a><button class="button" data-add="azure">Add to bag</button></div>
+  </div>
+</article><article class="product-card" data-family="Oriental" data-price="2100">
+  <a href="product.html?id=velvet" class="product-photo"><img src="images/velvet.webp" alt="Burgundy perfume bottle with deep red petals" width="512" height="512" loading="lazy"></a>
+  <div class="product-info">
+    <p class="eyebrow">Oriental · 50 ml</p>
+    <h3><a href="product.html?id=velvet">Pétale Rubis</a></h3>
+    <div class="price-row"><p>Red rose · Patchouli</p><span class="price">EGP 2,100</span></div>
+    <div class="card-actions"><a href="product.html?id=velvet" class="button outline">Discover</a><button class="button" data-add="velvet">Add to bag</button></div>
+  </div>
+</article></div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="brand">VELORA<small>FINE FRAGRANCE</small></a><p>A collection of evocative fragrances, inspired by texture, nature and memory.</p></div>
+        <div><h3>Explore</h3><a href="index.html">Home</a><a href="shop.html">Collection</a><a href="product.html">Signature Scent</a></div>
+        <div><h3>Discover</h3><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="cart.html">Shopping Bag</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 VELORA</span><span>Concept store · Web Workshop student project</span></div>
+    </div>
+  </footer>
+  <div class="toast" role="status" hidden></div>
+</body>
+</html>

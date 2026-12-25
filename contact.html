@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | VELORA</title>
+  <meta name="description" content="Get in touch with the VELORA concept store and find answers to common fragrance questions.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="topline">The VELORA collection · Six expressions of scent</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Velora home">VELORA<small>FINE FRAGRANCE</small></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html">Collection</a><a href="product.html">Signature Scent</a><a href="about.html">Our Story</a><a href="contact.html" aria-current="page">Contact</a><a href="cart.html" class="bag-link">Bag <span class="bag-count">0</span></a></nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="container page-heading"><p class="eyebrow">Contact</p><h1>Let's talk fragrance.</h1><p class="muted">Have a question about the collection or need help choosing a fragrance? Try the contact form below.</p></section>
+    <section class="container section split" style="padding-top: 0">
+      <form class="form validated-form" id="contact-form" novalidate>
+        <h2>Send a message</h2>
+        <div class="field"><label for="full-name">Full name *</label><input type="text" id="full-name" name="full-name" data-required aria-describedby="full-name-error" data-min="2" placeholder="Your name"><span class="error" id="full-name-error" aria-live="polite"></span></div>
+        <div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" data-required aria-describedby="email-error" placeholder="you@example.com"><span class="error" id="email-error" aria-live="polite"></span></div>
+        <div class="field"><label for="subject">Subject *</label><input type="text" id="subject" name="subject" data-required aria-describedby="subject-error" data-min="3" placeholder="What can we help with?"><span class="error" id="subject-error" aria-live="polite"></span></div>
+        <div class="field"><label for="message">Message *</label><textarea id="message" name="message" data-required aria-describedby="message-error" data-min="10" rows="5" placeholder="Write your message"></textarea><span class="error" id="message-error" aria-live="polite"></span></div>
+        <button type="submit" class="button">Send message</button>
+        <p class="success" role="status" hidden>Thank you! Your form was validated successfully. This demo does not send messages to a server.</p>
+      </form>
+      <aside>
+        <div class="info-panel"><h2>Fragrance advice</h2><p>Explore scent families in the collection or learn more about top, heart and base notes on product pages.</p><p class="muted">VELORA is a student concept store. No real messages or orders are processed.</p></div>
+        <div style="margin-top: 30px"><h2 style="font-size: 2rem">Frequently asked questions</h2><div class="faq">
+          <details><summary>What bottle size is available?</summary><p>All six fragrances in this concept collection are presented in 50 ml eau de parfum bottles.</p></details>
+          <details><summary>How can I choose a fragrance?</summary><p>Use the scent family filter and read the individual product's top, heart and base notes.</p></details>
+          <details><summary>Can I place a real order?</summary><p>No. The bag and checkout are interactive demonstrations for this front-end project only.</p></details>
+        </div></div>
+      </aside>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="brand">VELORA<small>FINE FRAGRANCE</small></a><p>A collection of evocative fragrances, inspired by texture, nature and memory.</p></div>
+        <div><h3>Explore</h3><a href="index.html">Home</a><a href="shop.html">Collection</a><a href="product.html">Signature Scent</a></div>
+        <div><h3>Discover</h3><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="cart.html">Shopping Bag</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 VELORA</span><span>Concept store · Web Workshop student project</span></div>
+    </div>
+  </footer>
+  <div class="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+// Catalog data shared by product details and the shopping bag.
+const products = [
+  { id: 'noir', name: 'Amber Noir', family: 'Oriental', price: 1850, image: 'noir.webp', alt: 'Dark amber perfume bottle on volcanic stone', notes: ['Bergamot', 'Amber resin', 'Sandalwood'], description: 'A warm, enveloping composition of golden amber and resin. A bright opening melts into a deep, velvety wood finish.' },
+  { id: 'rose', name: 'Rose Éclat', family: 'Floral', price: 1650, image: 'rose.webp', alt: 'Soft pink perfume bottle surrounded by rose petals', notes: ['Pink pepper', 'Damask rose', 'White musk'], description: 'Soft, luminous rose meets a whisper of pink pepper. A delicate trail of white musk gives this floral scent an effortless elegance.' },
+  { id: 'gold', name: 'Vanille Dorée', family: 'Gourmand', price: 1750, image: 'gold.webp', alt: 'Golden perfume bottle with vanilla accents', notes: ['Mandarin', 'Vanilla', 'Tonka bean'], description: 'A golden sweetness inspired by the last light of the day, balancing creamy vanilla with fresh mandarin and smooth tonka.' },
+  { id: 'cedar', name: 'Cèdre Vert', family: 'Woody', price: 1900, image: 'cedar.webp', alt: 'Dark green perfume bottle with cedar wood', notes: ['Cardamom', 'Cedarwood', 'Vetiver'], description: 'Earthy, quietly confident woods with a spicy cardamom opening and an elegant, dry vetiver finish.' },
+  { id: 'azure', name: 'Bergamote Bleue', family: 'Fresh', price: 1500, image: 'azure.webp', alt: 'Pale blue fragrance bottle with bergamot', notes: ['Bergamot', 'Sea accord', 'Clean musk'], description: 'An airy, refreshing blend of citrus and marine notes. Clean musk leaves a soft impression of cool, open air.' },
+  { id: 'velvet', name: 'Pétale Rubis', family: 'Oriental', price: 2100, image: 'velvet.webp', alt: 'Burgundy perfume bottle with red petals', notes: ['Saffron', 'Red rose', 'Patchouli'], description: 'Rich red rose and warming saffron give this composition an intimate, mysterious character, anchored by deep patchouli.' }
+];
+const formatPrice = amount => 'EGP ' + amount.toLocaleString('en-US');

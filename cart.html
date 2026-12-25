@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Bag | VELORA</title>
+  <meta name="description" content="Review your selected VELORA fragrances, change quantities and try the demo checkout form.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="topline">The VELORA collection · Six expressions of scent</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Velora home">VELORA<small>FINE FRAGRANCE</small></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html">Collection</a><a href="product.html">Signature Scent</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="cart.html" aria-current="page" class="bag-link">Bag <span class="bag-count">0</span></a></nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="container page-heading"><p class="eyebrow">Your selection</p><h1>Shopping bag.</h1><p class="muted">Review your fragrances and try the demonstration checkout.</p></section>
+    <section class="container section cart-layout" style="padding-top: 0">
+      <div>
+        <p id="order-confirmation" class="success" role="status" hidden>Your demo order was completed successfully. No payment was collected.</p>
+        <div id="cart-list"></div>
+        <div id="empty-cart" class="empty-cart"><h2 style="font-size: 2rem">Your bag is empty.</h2><p>Explore the collection and add your favorite scent.</p><a href="shop.html" class="button">Shop fragrances</a></div>
+        <a href="shop.html" class="link" style="display:inline-block; margin-top: 20px;">Continue shopping</a>
+      </div>
+      <aside class="info-panel">
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><strong id="subtotal">EGP 0</strong></div>
+        <div class="summary-row"><span>Delivery</span><span>Demo only</span></div>
+        <div class="summary-row total"><span>Total</span><span id="total">EGP 0</span></div>
+        <div id="checkout" hidden>
+          <form class="form validated-form" id="checkout-form" novalidate>
+            <h2>Demo checkout</h2>
+            <div class="field"><label for="order-name">Full name *</label><input type="text" id="order-name" name="order-name" data-required aria-describedby="order-name-error" data-min="2" placeholder="Your name"><span class="error" id="order-name-error" aria-live="polite"></span></div>
+            <div class="field"><label for="order-email">Email address *</label><input type="email" id="order-email" name="order-email" data-required aria-describedby="order-email-error" placeholder="you@example.com"><span class="error" id="order-email-error" aria-live="polite"></span></div>
+            <div class="field"><label for="order-city">City *</label><input type="text" id="order-city" name="order-city" data-required aria-describedby="order-city-error" data-min="2" placeholder="Your city"><span class="error" id="order-city-error" aria-live="polite"></span></div>
+            <p class="muted">No payment details are required. This is a simulated order.</p>
+            <button type="submit" class="button">Place demo order</button>
+            <p class="success" role="status" hidden>Demo checkout complete.</p>
+          </form>
+        </div>
+      </aside>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="brand">VELORA<small>FINE FRAGRANCE</small></a><p>A collection of evocative fragrances, inspired by texture, nature and memory.</p></div>
+        <div><h3>Explore</h3><a href="index.html">Home</a><a href="shop.html">Collection</a><a href="product.html">Signature Scent</a></div>
+        <div><h3>Discover</h3><a href="about.html">Our Story</a><a href="contact.html">Contact</a><a href="cart.html">Shopping Bag</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 VELORA</span><span>Concept store · Web Workshop student project</span></div>
+    </div>
+  </footer>
+  <div class="toast" role="status" hidden></div>
+</body>
+</html>
